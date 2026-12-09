@@ -168,6 +168,11 @@ Bun auto-loads `.env` from the working directory.
 | `/stop id:<n>` / `/stop all:true` | Stop one watch (with live autocomplete of your active watches) or stop all active watches |
 | `/help` | Quick reference inside Discord |
 
+When a watch has an `after:` / `before:` window, the filter summary (the `Matching your filter:` line in
+watch confirmations and alerts) shows it in one of three forms: `after 18:00` (only `after:` set),
+`before 23:00` (only `before:` set), or `18:00–23:00` (both set, joined by an en dash). Times are IST, and
+`before:` is exclusive.
+
 Supported links (mobile Share-sheet text around the URL is stripped automatically):
 - **BookMyShow:** `https://in.bookmyshow.com/<city>/movies/<movie>/ET…` or `https://in.bookmyshow.com/movies/<city>/<movie>/buytickets/ET…`
 - **District movies:** `https://www.district.in/movies/<movie>-movie-tickets-in-<city>-MV…` (`m.district.in` also works)
